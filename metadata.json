@@ -1,0 +1,7 @@
+{
+  "name": "Afsar Technology Quotation Maker",
+  "description": "Professional quotation and invoice generator for Afsar Technology CCTV business with PDF export and WhatsApp sharing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
